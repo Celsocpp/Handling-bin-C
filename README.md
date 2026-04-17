@@ -1,4 +1,4 @@
-# Handling-bin-C
+# Binary-file-processor-c
 
 ## Overview
 
